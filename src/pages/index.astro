@@ -1,50 +1,56 @@
 ---
-import BaseHead from '../components/BaseHead.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
-import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
+import Layout from '../layouts/BlogPost.astro';
 ---
 
-<!doctype html>
-<html lang="en">
-	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
-	</head>
-	<body>
-		<Header />
-		<main>
-			<h1>🧑‍🚀 Hello, Astronaut!</h1>
-			<p>
-				Welcome to the official <a href="https://astro.build/">Astro</a> blog starter template. This
-				template serves as a lightweight, minimally-styled starting point for anyone looking to build
-				a personal website, blog, or portfolio with Astro.
-			</p>
-			<p>
-				This template comes with a few integrations already configured in your
-				<code>astro.config.mjs</code> file. You can customize your setup with
-				<a href="https://astro.build/integrations">Astro Integrations</a> to add tools like Tailwind,
-				React, or Vue to your project.
-			</p>
-			<p>Here are a few ideas on how to get started with the template:</p>
-			<ul>
-				<li>Edit this page in <code>src/pages/index.astro</code></li>
-				<li>Edit the site header items in <code>src/components/Header.astro</code></li>
-				<li>Add your name to the footer in <code>src/components/Footer.astro</code></li>
-				<li>Check out the included blog posts in <code>src/content/blog/</code></li>
-				<li>Customize the blog post page layout in <code>src/layouts/BlogPost.astro</code></li>
-			</ul>
-			<p>
-				Have fun! If you get stuck, remember to <a href="https://docs.astro.build/"
-					>read the docs
-				</a> or <a href="https://astro.build/chat">join us on Discord</a> to ask questions.
-			</p>
-			<p>
-				Looking for a blog template with a bit more personality? Check out <a
-					href="https://github.com/Charca/astro-blog-template"
-					>astro-blog-template
-				</a> by <a href="https://twitter.com/Charca">Maxi Ferreira</a>.
-			</p>
-		</main>
-		<Footer />
-	</body>
-</html>
+<Layout
+	title="PerformX Custom Cursors - High-Performance WordPress UX Utilities"
+	description="Official documentation portal for the ultra-lightweight, smooth-trailing animated custom cursor plugin by PerformX."
+	pubDate={new Date('June 05, 2026')}
+	heroImage="/blog-placeholder-about.jpg"
+>
+	<p>
+		Welcome to the official documentation portal for <strong>PerformX Custom Cursors</strong>. 
+	</p>
+
+	<p>
+		This utility is engineered to replace generic browser cursors with an ultra-lightweight, smooth-trailing animated experience. It boosts user engagement and modernises website aesthetics without hurting Core Web Vitals or page load speeds.
+	</p>
+
+	<h3>🚀 Upcoming Features & Future Variations</h3>
+	<p>
+		We are actively developing future iterations of this framework to provide deeper visual flexibility. Upcoming rollouts will include:
+	</p>
+	<ul>
+		<li><strong>Interactive Hover Morphing:</strong> Cursors that dynamically morph into custom text or icons when hovering over specific buttons.</li>
+		<li><strong>Custom Image & SVG Uploads:</strong> A simple system to let you upload your own custom brand icons directly via the dashboard.</li>
+		<li><strong>Scroll-Driven Effects:</strong> Interactive trailing graphics that respond directly to page scrolling speeds.</li>
+	</ul>
+
+	<h3>⚠️ Implementation Precautions (Be Careful)</h3>
+	<p>
+		To maintain an optimal user experience, please keep the following technical considerations in mind:
+	</p>
+	<ul>
+		<li><strong>Size Restrictions:</strong> If modifying the code to use custom graphics, keep your cursor asset dimensions under 32x32 pixels. Larger files can cause browser rendering lag.</li>
+		<li><strong>Accessibility Overrides:</strong> Do not forcefully hide the cursor on input fields, textareas, or form elements. Users need visual clarity when typing or selecting data.</li>
+		<li><strong>Theme Conflicts:</strong> Some premium WordPress themes use their own custom cursor scripts. Ensure any theme-level cursor options are toggled off to avoid script conflicts and double-pointer rendering bugs.</li>
+	</ul>
+
+	<h3>🤝 Thank You for Choosing PerformX</h3>
+	<p>
+		Thank you for trying out PerformX Custom Cursors! We are committed to building high-performance, distraction-free web optimization tools that give digital platforms a distinct premium edge. Your trust drives our continuous improvement.
+	</p>
+
+	<h3>💡 Share Feedback & Suggest Visual Enhancements</h3>
+	<p>
+		We want to hear from you! PerformX Custom Cursors is built for the community, and your insights help us shape our development roadmap. 
+	</p>
+	<p>
+		Whether you have ideas for unique particle trailing animations, smart hover interactions, click ripple effects, or general performance tweaks, your feedback is invaluable.
+	</p>
+	<ul>
+		<li><strong>Feature Requests:</strong> Have an idea for a unique cursor shape or hover physics model? Let us know what style variations your website needs.</li>
+		<li><strong>Bug Reporting:</strong> If you encounter unexpected behavior or rendering layout issues on specific device viewports, share the details so we can deploy a patch.</li>
+		<li><strong>Drop Us a Line:</strong> Head over to our official <a href="https://github.com" target="_blank" rel="noopener">GitHub Repository Issues Page</a> to start a discussion thread or submit your enhancement ideas directly to our engineering team.</li>
+	</ul>
+</Layout>
