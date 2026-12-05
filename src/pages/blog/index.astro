@@ -14,10 +14,15 @@ const posts = (await getCollection('blog')).sort(
 <!doctype html>
 <html lang="en">
 	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+		<BaseHead title={`Production Showcase | ${SITE_TITLE}`} description="Real-world showcase of PerformX Custom Cursors configured across WordPress, Elementor, and LiteSpeed Cache environments." />
 		<style>
 			main {
 				width: 960px;
+			}
+			.showcase-intro {
+				margin-bottom: 2rem;
+				padding-bottom: 1.5rem;
+				border-bottom: 1px solid rgb(var(--gray-light));
 			}
 			ul {
 				display: flex;
@@ -88,13 +93,19 @@ const posts = (await getCollection('blog')).sort(
 	<body>
 		<Header />
 		<main>
+			<section class="showcase-intro">
+				<h1>PerformX Custom Cursors — Live Usage Showcase</h1>
+				<p>
+					Explore real-world production deployments demonstrating how <strong>PerformX Custom Cursors</strong> adapts to different design systems, color palettes, and geometric pointer options across <strong>WordPress, Elementor, and LiteSpeed Cache</strong> environments—without impacting Core Web Vitals.
+				</p>
+			</section>
 			<section>
 				<ul>
 					{
 						posts.map((post) => (
 							<li>
-								<a href={`/blog/${post.id}/`}>
-									<img width={720} height={360} src={post.data.heroImage} alt="" />
+								<a href={`/blog/${post.slug}/`}>
+									<img width={720} height={360} src={post.data.heroImage} alt={post.data.title} />
 									<h4 class="title">{post.data.title}</h4>
 									<p class="date">
 										<FormattedDate date={post.data.pubDate} />
