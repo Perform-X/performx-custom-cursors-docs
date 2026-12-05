@@ -2,7 +2,7 @@
 title: 'PerformX USA — Conversion-Focused Interactive UX on WordPress'
 description: 'How PerformX.us deploys PerformX Custom Cursors across its USA, UK, and UAE performance marketing portal.'
 pubDate: 'Dec 05 2026'
-heroImage: '/performx-banner.png'
+heroImage: '/website-showcase-4-performx-us.webp'
 ---
 
 **[PerformX USA](https://performx.us)** delivers data-driven paid media, conversion rate optimization (CRO), and funnel engineering across the USA, UK, and UAE.
