@@ -2,7 +2,7 @@
 title: 'PerformX Agency — WordPress + Elementor + LiteSpeed Showcase'
 description: 'How PerformX.me uses PerformX Custom Cursors alongside Elementor and LiteSpeed Cache for high-converting UX without Core Web Vitals loss.'
 pubDate: 'Dec 05 2026'
-heroImage: '/performx-banner.png'
+heroImage: '/website-showcase-1-performx-me.webp'
 ---
 
 **[PerformX](https://performx.me/)** is a full-stack performance marketing agency operating across India UK, UAE and the USA, helping startups and small businesses scale Reach, Revenue, and Retention.
