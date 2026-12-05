@@ -2,7 +2,7 @@
 title: 'Chicago SEO Company - High-Speed Technical SEO & Custom Cursor UX'
 description: 'How SEOChicago.company pairs technical SEO performance with PerformX Custom Cursors on WordPress, Elementor, and LiteSpeed.'
 pubDate: 'Dec 05 2026'
-heroImage: '/banner.png'
+heroImage: '/website-showcase-3-chicago-seo.webp'
 ---
 
 **[Chicago SEO Company](https://seochicago.company)** provides local, technical, on-page, and video SEO services for competitive businesses across Chicago, Illinois.
