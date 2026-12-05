@@ -2,7 +2,7 @@
 title: 'Dubai Racking UAE — Industrial B2B UX Enhancement on WordPress'
 description: 'See how Dubai Racking integrates PerformX Custom Cursors with WordPress, Elementor, and LiteSpeed Cache to modernize B2B industrial navigation.'
 pubDate: 'Dec 05 2026'
-heroImage: '/performx-banner.png'
+heroImage: '/website-showcase-2-dubai-racking.webp'
 ---
 
 **[Dubai Racking](https://dubairacking.com)** is one of the UAE's leading suppliers of commercial shelving, warehouse pallet racking, and automated storage solutions.
