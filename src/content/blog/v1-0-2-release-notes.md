@@ -2,7 +2,7 @@
 title: 'PerformX Custom Cursors v1.0.2 — Release Notes & WordPress Stack Guide'
 description: 'Full changelog for PerformX Custom Cursors v1.0.2, featuring Elementor isolation, LiteSpeed Cache integration, and GPU-accelerated rendering.'
 pubDate: 'Dec 05 2026'
-heroImage: '/performx-banner.png'
+heroImage: '/v1.0.2 release.png'
 ---
 
 Version **1.0.2** of **PerformX Custom Cursors** brings refined rendering performance and tighter compatibility with modern WordPress performance stacks (**WordPress + Elementor + LiteSpeed Cache**).
